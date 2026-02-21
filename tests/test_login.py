@@ -1,5 +1,5 @@
 import pytest
-from pages import login
+from pages.Login import login
 
 def test_valid_login():
     """Test login with valid credentials."""
